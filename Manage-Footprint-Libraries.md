@@ -30,6 +30,8 @@ You can open Footprint editor in either Kicad Main Page or inside Pcbnew
 
 From Footprint Editor go to Preference > Manage Footprint Libraries > Browse Libraries > locate 00 Nottingham.pretty > Select all the folder inside it > OK
 
+Voila! The footprint should appear whenever you browse through the libraries.
+
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/manage%20libraries%20location.PNG)
 
 
