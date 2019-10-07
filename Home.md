@@ -1,10 +1,12 @@
-**What it is**
+# About This Wiki
 
 The purpose for this repo is to help user to choose the proper footprint used in module. Instead of browsing through the never ending list of Kicad's libraries and wondering whether it is the right one, user can simple choose from this filtered footprint. 
 
 Footprint are edited to comply with class 1 PCB so that user are able to hand solder the components and whats available on the shelf.
 
+## Overview
 
+Manage Footprint Libraries
 
 
 
