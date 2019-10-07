@@ -6,7 +6,7 @@ Yeah, goodluck scrolling through the library list to find your specific footprin
 
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/Default%20library%20view.PNG)
 
-Instead, this libraries helps to narrow down the filter list down to the utmost basic resitor. Depending on your board, you may need to choose vertical layout if space is your concerns.
+Instead, this libraries helps to narrow down the filter list down to its utmost basic. Depending on your board, you may need to choose vertical layout if space is your concerns.
 
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/kicad_nottingham%20library%20view.PNG)
 
