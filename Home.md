@@ -6,7 +6,9 @@ Footprint are edited to comply with class 1 PCB so that user are able to hand so
 
 ## Overview
 
-Manage Footprint Libraries
+[Feature](https://github.com/NaimFuad/Kicad_Nottingham/wiki/Feature) - What this libraries offers
+
+[Manage Footprint Libraries](https://github.com/NaimFuad/Kicad_Nottingham/wiki/Manage-Footprint-Libraries) - Step-by-step guide on how to install this library
 
 
 
