@@ -1,12 +1,12 @@
-# Manage Footprint Libraries
+
 
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/manage%20libraries.PNG)
 
-## Default Kicad File
+# Default Kicad File
 
 By default, your Kicad file should be located in _C:\Program Files\Kicad_. If not, please reinstall your kicad and chose the default location provided.
 
-## Default Kicad libraries
+# Default Kicad libraries
 
 All libraries (i.e Footprint, 3D file, and Symbol) is located in _C:\Program Files\KiCad\share\kicad_ where ;
 
