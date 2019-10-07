@@ -1,6 +1,6 @@
-# Feature
 
-## 1. Footprint Filter
+
+# 1. Footprint Filter
 
 Yeah, goodluck scrolling through the library list to find your specific footprint. Just look at it!
 
@@ -11,7 +11,7 @@ Instead, this libraries helps to narrow down the filter list down to its utmost 
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/kicad_nottingham%20library%20view.PNG)
 
 
-## 2. Footprint Manipulation
+# 2. Footprint Edits
 
 The footprint provided by kicad are great for mass production board but its a nightmare for prototype board where the components need to be hand soldered. The copper pad/land usually end up peeling off from the FR4 base itself.
 
