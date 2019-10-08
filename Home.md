@@ -4,6 +4,8 @@ The purpose for this repositories is to help user to choose the proper footprint
 
 Footprint are edited to comply with class 1 PCB so that user are able to hand solder the components and with whats components available on the shelf.
 
+**Tried and tested with Kicad Version 5.0.1**
+
 ![](https://github.com/NaimFuad/Kicad_Nottingham/blob/master/saved%20images/KiCad-Logo.svg.png)
 
 ## Overview
